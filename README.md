@@ -11,6 +11,8 @@ pasted into the system prompt.
 
 This repo is that claim, made checkable.
 
+**[→ Try all four, no signup, no key needed](https://benjaminkapell.github.io/wrapped/)**
+
 ```
 src/engine/engine.js   74 lines   ← the entire "AI"
 src/packs/mentor.md    33 lines   ← a €9.99/mo product
